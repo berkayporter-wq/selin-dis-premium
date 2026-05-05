@@ -9,8 +9,15 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        blue: {
+          500: "#3B82F6",
+          600: "#2563EB",
+        },
+        gold: "#D4AF37",
+      },
+      fontFamily: {
+        sans: ["var(--font-inter)", "Arial", "sans-serif"],
+        serif: ["var(--font-playfair)", "Georgia", "serif"],
       },
     },
   },
